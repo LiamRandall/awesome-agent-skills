@@ -749,6 +749,11 @@ Comprehensive SaaS marketing stack skills by [Corey Haines](https://github.com/c
 - [kodaforge/fable5-mode](https://github.com/kodaforge/fable5-mode) - Claude Code skill and guard hooks for plan gates, self-verification, and sub-agent routing
 - [YuqingNicole/variant-design-skill](https://github.com/YuqingNicole/variant-design-skill) - Turns one brief into three comparable UI directions (A/B/C), with snapshot undo and UX review
 - [ops0-ai/oxid](https://github.com/ops0-ai/oxid/tree/main/integrations/claude-code/oxid) - Run Terraform and OpenTofu with per-resource locks, stale-plan checks and run history
+- [cosmonic-labs/webassembly-component-development](https://github.com/cosmonic-labs/skills/tree/main/webassembly/webassembly-component-development) - Build, compose and debug WebAssembly components
+- [cosmonic-labs/wit-interface-design](https://github.com/cosmonic-labs/skills/tree/main/webassembly/wit-interface-design) - Design and review WIT interfaces, worlds and packages
+- [cosmonic-labs/wash](https://github.com/cosmonic-labs/skills/tree/main/webassembly/wash) - Build and run CNCF wasmCloud components with the wash CLI
+- [cosmonic-labs/cosmonic-go](https://github.com/cosmonic-labs/skills/tree/main/webassembly/cosmonic-go) - Build and debug Go and TinyGo WebAssembly components
+- [cosmonic-labs/cosmonic-sandbox](https://github.com/cosmonic-labs/skills/tree/main/products/desktop/cosmonic-sandbox) - Build and deploy sandboxed apps on Cosmonic Desktop
 </details>
 
 <details>
